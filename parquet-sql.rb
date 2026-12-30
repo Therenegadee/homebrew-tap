@@ -5,20 +5,20 @@
 class ParquetSql < Formula
   desc "Execute SQL queries on Parquet files"
   homepage "https://github.com/Therenegadee/parquet-sql"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Therenegadee/parquet-sql/releases/download/v0.1.2/parquet-sql_0.1.2_darwin_amd64.tar.gz"
-      sha256 "eb51cfb3bf483dfacfb647b51d48eeb5320816972f8da105a8558208a22ae00c"
+      url "https://github.com/Therenegadee/parquet-sql/releases/download/v0.1.3/parquet-sql_0.1.3_darwin_amd64.tar.gz"
+      sha256 "48d9e65cc672e56925f63d2ad0d1cf948840bf11d83583f4dc3d7bd8529819ac"
 
       define_method(:install) do
         bin.install "parquet-sql"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Therenegadee/parquet-sql/releases/download/v0.1.2/parquet-sql_0.1.2_darwin_arm64.tar.gz"
-      sha256 "5cd7edd4bd755e1215aea2f89808a3c970f0633a9c4ac16b32662db562b27026"
+      url "https://github.com/Therenegadee/parquet-sql/releases/download/v0.1.3/parquet-sql_0.1.3_darwin_arm64.tar.gz"
+      sha256 "a53a6b35d6bf346d9a5c16eb86ae21be33e55e48ee4e34cbcbe8188681db634c"
 
       define_method(:install) do
         bin.install "parquet-sql"
@@ -28,15 +28,15 @@ class ParquetSql < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Therenegadee/parquet-sql/releases/download/v0.1.2/parquet-sql_0.1.2_linux_amd64.tar.gz"
-      sha256 "8b5655b2ece3955382b4c9b6fe0cbb8ffc1d2f816a38ff4279ad40f26d3f659a"
+      url "https://github.com/Therenegadee/parquet-sql/releases/download/v0.1.3/parquet-sql_0.1.3_linux_amd64.tar.gz"
+      sha256 "8cd38222566bdc2cce3371c13bbb1fb8288de60f77a4db1238fda32660e7d19e"
       define_method(:install) do
         bin.install "parquet-sql"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Therenegadee/parquet-sql/releases/download/v0.1.2/parquet-sql_0.1.2_linux_arm64.tar.gz"
-      sha256 "436e16f9a956776d43e3c71c6e32ecc9ae92edbad029e74741852c85cc9fa14b"
+      url "https://github.com/Therenegadee/parquet-sql/releases/download/v0.1.3/parquet-sql_0.1.3_linux_arm64.tar.gz"
+      sha256 "f92a66bf8fa16f952ae082e2e624e2eb7728c7bd23d3a9e8edc511cb675aed2e"
       define_method(:install) do
         bin.install "parquet-sql"
       end
